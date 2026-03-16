@@ -1,0 +1,47 @@
+{
+  "_meta": {
+    "models": {
+      "venue": "A physical location for the event — includes name, address, and lat/lng coordinates for map placement."
+    },
+    "relationships": [
+      "The VenueMap component receives a flat list of venues — no event or schedule data is needed"
+    ]
+  },
+  "venues": [
+    {
+      "id": "ven-001",
+      "name": "The Beehive",
+      "address": "32 W 200 S, Salt Lake City, UT 84101",
+      "latitude": 40.7608,
+      "longitude": -111.8910
+    },
+    {
+      "id": "ven-002",
+      "name": "Kiln SLC",
+      "address": "48 W 300 N, Salt Lake City, UT 84103",
+      "latitude": 40.7694,
+      "longitude": -111.8954
+    },
+    {
+      "id": "ven-003",
+      "name": "Utah State Capitol Rotunda",
+      "address": "350 N State St, Salt Lake City, UT 84114",
+      "latitude": 40.7773,
+      "longitude": -111.8885
+    },
+    {
+      "id": "ven-004",
+      "name": "UMOCA",
+      "address": "20 S West Temple, Salt Lake City, UT 84101",
+      "latitude": 40.7591,
+      "longitude": -111.8966
+    },
+    {
+      "id": "ven-005",
+      "name": "The Gateway Pavilion",
+      "address": "400 W 200 S, Salt Lake City, UT 84101",
+      "latitude": 40.7600,
+      "longitude": -111.9012
+    }
+  ]
+}

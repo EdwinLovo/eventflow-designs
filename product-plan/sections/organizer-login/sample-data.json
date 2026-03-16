@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "models": {
+      "loginPage": "Static content displayed on the organizer login screen — tagline, feature highlights, and notices."
+    },
+    "relationships": [
+      "The login page has no data relationships — it is a static content screen with a single Google OAuth action."
+    ]
+  },
+  "tagline": "Run your event. Not your inbox.",
+  "description": "EventFlow gives organizers a single place to manage multi-venue schedules, track registrations, and let attendees build their own agendas.",
+  "features": [
+    {
+      "icon": "calendar",
+      "title": "Multi-day schedules",
+      "description": "Build and publish complex schedules across multiple venues and tracks."
+    },
+    {
+      "icon": "map-pin",
+      "title": "Venue map",
+      "description": "Show attendees exactly where to go with an interactive map of all your venues."
+    },
+    {
+      "icon": "bar-chart",
+      "title": "Live registration insights",
+      "description": "See who's registered and which sessions are filling up — in real time."
+    }
+  ],
+  "organizerNotice": "This portal is for event organizers only. Looking to register as an attendee? Check your confirmation email for your personal link.",
+  "states": {
+    "idle": {
+      "buttonLabel": "Continue with Google"
+    },
+    "loading": {
+      "buttonLabel": "Signing in..."
+    },
+    "error": {
+      "message": "Something went wrong. Please try again or contact support if the issue persists."
+    }
+  }
+}

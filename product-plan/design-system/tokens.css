@@ -1,0 +1,31 @@
+/* Design Tokens for EventFlow */
+
+:root {
+  /* Primary — Amber */
+  --color-primary-50: oklch(0.987 0.022 95.277);
+  --color-primary-100: oklch(0.962 0.059 95.617);
+  --color-primary-200: oklch(0.924 0.12 95.746);
+  --color-primary-400: oklch(0.828 0.189 84.429);
+  --color-primary-500: oklch(0.769 0.188 70.08);
+  --color-primary-600: oklch(0.666 0.179 58.318);
+
+  /* Secondary — Slate */
+  --color-secondary-100: oklch(0.968 0.007 247.896);
+  --color-secondary-500: oklch(0.554 0.046 257.417);
+  --color-secondary-700: oklch(0.372 0.044 257.281);
+
+  /* Neutral — Zinc */
+  --color-neutral-50: oklch(0.985 0 0);
+  --color-neutral-100: oklch(0.967 0.001 286.375);
+  --color-neutral-200: oklch(0.92 0.004 286.32);
+  --color-neutral-400: oklch(0.705 0.015 286.067);
+  --color-neutral-500: oklch(0.552 0.016 285.938);
+  --color-neutral-600: oklch(0.442 0.017 285.786);
+  --color-neutral-900: oklch(0.21 0.006 285.885);
+  --color-neutral-950: oklch(0.141 0.005 285.823);
+
+  /* Typography */
+  --font-heading: 'Inter', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

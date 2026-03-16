@@ -1,0 +1,137 @@
+{
+  "_meta": {
+    "models": {
+      "attendee": "The registered person viewing the dashboard — identified by name and email.",
+      "event": "The event this dashboard is scoped to — includes name, dates, and description.",
+      "venue": "A physical location for the event, with address and coordinates for the map.",
+      "scheduleItem": "A single session within the event schedule, with optional capacity tracking and a derived capacity status.",
+      "agendaItemIds": "An array of schedule item IDs the attendee has added to their personal agenda."
+    },
+    "relationships": [
+      "The dashboard is scoped to one attendee and one event",
+      "Each scheduleItem belongs to a venue",
+      "agendaItemIds is a flat list of scheduleItem IDs — the UI derives 'added' state from this list",
+      "Capacity status is derived from capacity and spotsRemaining fields"
+    ]
+  },
+  "attendee": {
+    "id": "att-001",
+    "name": "Jordan Lehi",
+    "email": "jordan@meridianstudio.co"
+  },
+  "event": {
+    "id": "evt-001",
+    "name": "Utah Tech Week 2026",
+    "slug": "utah-tech-week-2026",
+    "description": "The premier technology event series in the Mountain West — five days of talks, workshops, and networking across Salt Lake City's most exciting venues.",
+    "coverImageUrl": null,
+    "startDate": "2026-09-14",
+    "endDate": "2026-09-18"
+  },
+  "venues": [
+    {
+      "id": "ven-001",
+      "name": "The Beehive",
+      "address": "32 W 200 S, Salt Lake City, UT 84101",
+      "latitude": 40.7608,
+      "longitude": -111.8910
+    },
+    {
+      "id": "ven-002",
+      "name": "Kiln SLC",
+      "address": "48 W 300 N, Salt Lake City, UT 84103",
+      "latitude": 40.7694,
+      "longitude": -111.8954
+    },
+    {
+      "id": "ven-003",
+      "name": "Utah State Capitol Rotunda",
+      "address": "350 N State St, Salt Lake City, UT 84114",
+      "latitude": 40.7773,
+      "longitude": -111.8885
+    }
+  ],
+  "scheduleItems": [
+    {
+      "id": "si-001",
+      "venueId": "ven-001",
+      "venueName": "The Beehive",
+      "title": "Opening Keynote: Building for the Next 10 Years",
+      "description": "A forward-looking conversation with Utah's leading founders.",
+      "startTime": "2026-09-14T09:00:00Z",
+      "endTime": "2026-09-14T10:00:00Z",
+      "track": "Keynote",
+      "speakerName": "Jordan Lehi",
+      "speakerTitle": "CEO, Meridian Labs",
+      "capacity": 200,
+      "spotsRemaining": 200,
+      "isFull": false,
+      "capacityStatus": "available"
+    },
+    {
+      "id": "si-002",
+      "venueId": "ven-002",
+      "venueName": "Kiln SLC",
+      "title": "AI in Production: What Nobody Tells You",
+      "description": "A candid look at the gap between AI demos and production systems.",
+      "startTime": "2026-09-14T11:00:00Z",
+      "endTime": "2026-09-14T12:00:00Z",
+      "track": "AI",
+      "speakerName": "Priya Okonkwo",
+      "speakerTitle": "Staff Engineer, Sable AI",
+      "capacity": 80,
+      "spotsRemaining": 6,
+      "isFull": false,
+      "capacityStatus": "limited"
+    },
+    {
+      "id": "si-003",
+      "venueId": "ven-001",
+      "venueName": "The Beehive",
+      "title": "Fundraising in a Tough Market",
+      "description": null,
+      "startTime": "2026-09-14T13:00:00Z",
+      "endTime": "2026-09-14T14:00:00Z",
+      "track": "Founders",
+      "speakerName": "Marcus Webb",
+      "speakerTitle": "Partner, High West Ventures",
+      "capacity": null,
+      "spotsRemaining": null,
+      "isFull": false,
+      "capacityStatus": "available"
+    },
+    {
+      "id": "si-004",
+      "venueId": "ven-003",
+      "venueName": "Utah State Capitol Rotunda",
+      "title": "Evening Networking Reception",
+      "description": "Close out Day 1 with drinks and conversation.",
+      "startTime": "2026-09-14T18:00:00Z",
+      "endTime": "2026-09-14T20:00:00Z",
+      "track": "Networking",
+      "speakerName": null,
+      "speakerTitle": null,
+      "capacity": 300,
+      "spotsRemaining": 0,
+      "isFull": true,
+      "capacityStatus": "full"
+    },
+    {
+      "id": "si-005",
+      "venueId": "ven-002",
+      "venueName": "Kiln SLC",
+      "title": "Design Systems at Scale",
+      "description": "How three Utah companies built design systems that scaled to 50+ engineers.",
+      "startTime": "2026-09-15T10:00:00Z",
+      "endTime": "2026-09-15T11:00:00Z",
+      "track": "Design",
+      "speakerName": "Camille Reyes",
+      "speakerTitle": "Head of Design, Crestline",
+      "capacity": 60,
+      "spotsRemaining": 4,
+      "isFull": false,
+      "capacityStatus": "limited"
+    }
+  ],
+  "agendaItemIds": ["si-001", "si-002", "si-007"]
+}

@@ -1,0 +1,272 @@
+{
+  "_meta": {
+    "models": {
+      "event": "An event hosted by an organization — has a schedule, venues, and registrations.",
+      "venue": "A physical location associated with a specific event, with coordinates for the map.",
+      "scheduleItem": "A single session, talk, or workshop within an event, assigned to a venue and time slot.",
+      "registration": "A record of an attendee registering for an event, with payment status.",
+      "analytics": "Aggregated stats for a single event — registration counts and per-session interest."
+    },
+    "relationships": [
+      "An organization has many events",
+      "An event has many venues, scheduleItems, and registrations",
+      "A scheduleItem belongs to an event and optionally to a venue",
+      "A registration belongs to an event and an attendee"
+    ]
+  },
+  "events": [
+    {
+      "id": "evt-001",
+      "name": "Utah Tech Week 2026",
+      "slug": "utah-tech-week-2026",
+      "description": "The premier technology event series in the Mountain West — five days of talks, workshops, and networking across Salt Lake City's most exciting venues.",
+      "coverImageUrl": null,
+      "startDate": "2026-09-14",
+      "endDate": "2026-09-18",
+      "visibility": "public",
+      "ticketType": "paid",
+      "ticketPriceCents": 2500,
+      "createdAt": "2026-03-01T10:00:00Z",
+      "registrationCount": 142,
+      "sessionCount": 24
+    },
+    {
+      "id": "evt-002",
+      "name": "AI & Founders Dinner",
+      "slug": "ai-founders-dinner-2026",
+      "description": "An intimate evening for founders and AI practitioners to connect over dinner and candid conversations.",
+      "coverImageUrl": null,
+      "startDate": "2026-09-15",
+      "endDate": "2026-09-15",
+      "visibility": "private",
+      "ticketType": "free",
+      "ticketPriceCents": null,
+      "createdAt": "2026-03-05T14:30:00Z",
+      "registrationCount": 38,
+      "sessionCount": 3
+    },
+    {
+      "id": "evt-003",
+      "name": "SLC Dev Day",
+      "slug": "slc-dev-day-2026",
+      "description": "A single-day deep dive for engineers — hands-on workshops covering backend architecture, frontend performance, and developer tooling.",
+      "coverImageUrl": null,
+      "startDate": "2026-09-17",
+      "endDate": "2026-09-17",
+      "visibility": "public",
+      "ticketType": "paid",
+      "ticketPriceCents": 4900,
+      "createdAt": "2026-03-08T09:15:00Z",
+      "registrationCount": 61,
+      "sessionCount": 8
+    },
+    {
+      "id": "evt-004",
+      "name": "Startup Pitch Night",
+      "slug": "startup-pitch-night-2026",
+      "description": "Eight early-stage startups pitch to a panel of local investors. Open to the public.",
+      "coverImageUrl": null,
+      "startDate": "2026-09-16",
+      "endDate": "2026-09-16",
+      "visibility": "public",
+      "ticketType": "free",
+      "ticketPriceCents": null,
+      "createdAt": "2026-03-10T11:00:00Z",
+      "registrationCount": 0,
+      "sessionCount": 0
+    }
+  ],
+  "selectedEvent": {
+    "id": "evt-001",
+    "name": "Utah Tech Week 2026",
+    "slug": "utah-tech-week-2026",
+    "description": "The premier technology event series in the Mountain West — five days of talks, workshops, and networking across Salt Lake City's most exciting venues.",
+    "coverImageUrl": null,
+    "startDate": "2026-09-14",
+    "endDate": "2026-09-18",
+    "visibility": "public",
+    "ticketType": "paid",
+    "ticketPriceCents": 2500,
+    "createdAt": "2026-03-01T10:00:00Z",
+    "registrationCount": 142,
+    "sessionCount": 24
+  },
+  "venues": [
+    {
+      "id": "ven-001",
+      "eventId": "evt-001",
+      "name": "The Beehive",
+      "address": "32 W 200 S, Salt Lake City, UT 84101",
+      "latitude": 40.7608,
+      "longitude": -111.8910
+    },
+    {
+      "id": "ven-002",
+      "eventId": "evt-001",
+      "name": "Kiln SLC",
+      "address": "48 W 300 N, Salt Lake City, UT 84103",
+      "latitude": 40.7694,
+      "longitude": -111.8954
+    },
+    {
+      "id": "ven-003",
+      "eventId": "evt-001",
+      "name": "Utah State Capitol Rotunda",
+      "address": "350 N State St, Salt Lake City, UT 84114",
+      "latitude": 40.7773,
+      "longitude": -111.8885
+    }
+  ],
+  "scheduleItems": [
+    {
+      "id": "si-001",
+      "eventId": "evt-001",
+      "venueId": "ven-001",
+      "venueName": "The Beehive",
+      "title": "Opening Keynote: Building for the Next 10 Years",
+      "description": "A forward-looking conversation with Utah's leading founders on what the next decade of technology looks like for the Mountain West.",
+      "startTime": "2026-09-14T09:00:00Z",
+      "endTime": "2026-09-14T10:00:00Z",
+      "capacity": 200,
+      "track": "Keynote",
+      "speakerName": "Jordan Lehi",
+      "speakerTitle": "CEO, Meridian Labs"
+    },
+    {
+      "id": "si-002",
+      "eventId": "evt-001",
+      "venueId": "ven-002",
+      "venueName": "Kiln SLC",
+      "title": "AI in Production: What Nobody Tells You",
+      "description": "A candid look at the gap between AI demos and production systems — latency, cost, hallucination rates, and how to actually ship.",
+      "startTime": "2026-09-14T11:00:00Z",
+      "endTime": "2026-09-14T12:00:00Z",
+      "capacity": 80,
+      "track": "AI",
+      "speakerName": "Priya Okonkwo",
+      "speakerTitle": "Staff Engineer, Sable AI"
+    },
+    {
+      "id": "si-003",
+      "eventId": "evt-001",
+      "venueId": "ven-001",
+      "venueName": "The Beehive",
+      "title": "Fundraising in a Tough Market",
+      "description": null,
+      "startTime": "2026-09-14T13:00:00Z",
+      "endTime": "2026-09-14T14:00:00Z",
+      "capacity": null,
+      "track": "Founders",
+      "speakerName": "Marcus Webb",
+      "speakerTitle": "Partner, High West Ventures"
+    },
+    {
+      "id": "si-004",
+      "eventId": "evt-001",
+      "venueId": "ven-003",
+      "venueName": "Utah State Capitol Rotunda",
+      "title": "Evening Networking Reception",
+      "description": "Close out Day 1 with drinks and conversation at the Capitol Rotunda. Open to all registered attendees.",
+      "startTime": "2026-09-14T18:00:00Z",
+      "endTime": "2026-09-14T20:00:00Z",
+      "capacity": 300,
+      "track": "Networking",
+      "speakerName": null,
+      "speakerTitle": null
+    },
+    {
+      "id": "si-005",
+      "eventId": "evt-001",
+      "venueId": "ven-002",
+      "venueName": "Kiln SLC",
+      "title": "Design Systems at Scale",
+      "description": "How three Utah companies built and maintained design systems that scaled to 50+ engineers.",
+      "startTime": "2026-09-15T10:00:00Z",
+      "endTime": "2026-09-15T11:00:00Z",
+      "capacity": 60,
+      "track": "Design",
+      "speakerName": "Camille Reyes",
+      "speakerTitle": "Head of Design, Crestline"
+    },
+    {
+      "id": "si-006",
+      "eventId": "evt-001",
+      "venueId": "ven-001",
+      "venueName": "The Beehive",
+      "title": "The State of Utah's Startup Ecosystem",
+      "description": "A data-driven look at startup formation, VC activity, and talent pipelines in the Mountain West region.",
+      "startTime": "2026-09-15T14:00:00Z",
+      "endTime": "2026-09-15T15:00:00Z",
+      "capacity": 150,
+      "track": "Founders",
+      "speakerName": "Taylor Soren",
+      "speakerTitle": "Director, Silicon Slopes"
+    }
+  ],
+  "registrations": [
+    {
+      "id": "reg-001",
+      "eventId": "evt-001",
+      "attendeeName": "Nadia Ferreira",
+      "attendeeEmail": "nadia@ferreira.dev",
+      "paymentStatus": "completed",
+      "registeredAt": "2026-03-02T08:30:00Z"
+    },
+    {
+      "id": "reg-002",
+      "eventId": "evt-001",
+      "attendeeName": "Ben Ashworth",
+      "attendeeEmail": "ben.ashworth@outlook.com",
+      "paymentStatus": "completed",
+      "registeredAt": "2026-03-03T14:10:00Z"
+    },
+    {
+      "id": "reg-003",
+      "eventId": "evt-001",
+      "attendeeName": "Luz Mendoza",
+      "attendeeEmail": "luz@luzdesigns.co",
+      "paymentStatus": "completed",
+      "registeredAt": "2026-03-04T09:45:00Z"
+    },
+    {
+      "id": "reg-004",
+      "eventId": "evt-001",
+      "attendeeName": "Omar Khalil",
+      "attendeeEmail": "okhalil@techventures.io",
+      "paymentStatus": "pending",
+      "registeredAt": "2026-03-10T16:20:00Z"
+    },
+    {
+      "id": "reg-005",
+      "eventId": "evt-001",
+      "attendeeName": "Sierra Blackwood",
+      "attendeeEmail": "sierra.b@gmail.com",
+      "paymentStatus": "failed",
+      "registeredAt": "2026-03-11T11:05:00Z"
+    }
+  ],
+  "analytics": {
+    "totalRegistrations": 142,
+    "registrationsOverTime": [
+      { "date": "2026-03-01", "count": 4 },
+      { "date": "2026-03-02", "count": 9 },
+      { "date": "2026-03-03", "count": 14 },
+      { "date": "2026-03-04", "count": 11 },
+      { "date": "2026-03-05", "count": 22 },
+      { "date": "2026-03-06", "count": 8 },
+      { "date": "2026-03-07", "count": 6 },
+      { "date": "2026-03-08", "count": 18 },
+      { "date": "2026-03-09", "count": 25 },
+      { "date": "2026-03-10", "count": 15 },
+      { "date": "2026-03-11", "count": 10 }
+    ],
+    "topSessions": [
+      { "sessionId": "si-001", "title": "Opening Keynote: Building for the Next 10 Years", "agendaCount": 118 },
+      { "sessionId": "si-004", "title": "Evening Networking Reception", "agendaCount": 97 },
+      { "sessionId": "si-002", "title": "AI in Production: What Nobody Tells You", "agendaCount": 84 },
+      { "sessionId": "si-006", "title": "The State of Utah's Startup Ecosystem", "agendaCount": 71 },
+      { "sessionId": "si-003", "title": "Fundraising in a Tough Market", "agendaCount": 63 },
+      { "sessionId": "si-005", "title": "Design Systems at Scale", "agendaCount": 41 }
+    ]
+  }
+}

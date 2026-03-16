@@ -1,0 +1,178 @@
+{
+  "_meta": {
+    "models": {
+      "event": "The event being viewed — includes all public-facing details like name, dates, description, and ticket info.",
+      "venue": "A physical location for the event, with address and coordinates for the map.",
+      "scheduleItem": "A single session within the event schedule, shown publicly with time, venue, track, and speaker.",
+      "registrationForm": "The form state for the registration modal — captures name and email."
+    },
+    "relationships": [
+      "An event has many venues and scheduleItems",
+      "Each scheduleItem belongs to a venue and has an optional track tag",
+      "The registrationForm is submitted against an event"
+    ]
+  },
+  "event": {
+    "id": "evt-001",
+    "name": "Utah Tech Week 2026",
+    "slug": "utah-tech-week-2026",
+    "description": "The premier technology event series in the Mountain West — five days of talks, workshops, and networking across Salt Lake City's most exciting venues. Whether you're a founder, engineer, designer, or investor, Utah Tech Week brings together the people building the future of the region.",
+    "coverImageUrl": null,
+    "startDate": "2026-09-14",
+    "endDate": "2026-09-18",
+    "visibility": "public",
+    "ticketType": "paid",
+    "ticketPriceCents": 2500
+  },
+  "venues": [
+    {
+      "id": "ven-001",
+      "name": "The Beehive",
+      "address": "32 W 200 S, Salt Lake City, UT 84101",
+      "latitude": 40.7608,
+      "longitude": -111.8910
+    },
+    {
+      "id": "ven-002",
+      "name": "Kiln SLC",
+      "address": "48 W 300 N, Salt Lake City, UT 84103",
+      "latitude": 40.7694,
+      "longitude": -111.8954
+    },
+    {
+      "id": "ven-003",
+      "name": "Utah State Capitol Rotunda",
+      "address": "350 N State St, Salt Lake City, UT 84114",
+      "latitude": 40.7773,
+      "longitude": -111.8885
+    }
+  ],
+  "scheduleItems": [
+    {
+      "id": "si-001",
+      "venueId": "ven-001",
+      "venueName": "The Beehive",
+      "title": "Opening Keynote: Building for the Next 10 Years",
+      "description": "A forward-looking conversation with Utah's leading founders on what the next decade of technology looks like for the Mountain West.",
+      "startTime": "2026-09-14T09:00:00Z",
+      "endTime": "2026-09-14T10:00:00Z",
+      "track": "Keynote",
+      "speakerName": "Jordan Lehi",
+      "speakerTitle": "CEO, Meridian Labs",
+      "capacity": 200
+    },
+    {
+      "id": "si-002",
+      "venueId": "ven-002",
+      "venueName": "Kiln SLC",
+      "title": "AI in Production: What Nobody Tells You",
+      "description": "A candid look at the gap between AI demos and production systems — latency, cost, hallucination rates, and how to actually ship.",
+      "startTime": "2026-09-14T11:00:00Z",
+      "endTime": "2026-09-14T12:00:00Z",
+      "track": "AI",
+      "speakerName": "Priya Okonkwo",
+      "speakerTitle": "Staff Engineer, Sable AI",
+      "capacity": 80
+    },
+    {
+      "id": "si-003",
+      "venueId": "ven-001",
+      "venueName": "The Beehive",
+      "title": "Fundraising in a Tough Market",
+      "description": null,
+      "startTime": "2026-09-14T13:00:00Z",
+      "endTime": "2026-09-14T14:00:00Z",
+      "track": "Founders",
+      "speakerName": "Marcus Webb",
+      "speakerTitle": "Partner, High West Ventures",
+      "capacity": null
+    },
+    {
+      "id": "si-004",
+      "venueId": "ven-003",
+      "venueName": "Utah State Capitol Rotunda",
+      "title": "Evening Networking Reception",
+      "description": "Close out Day 1 with drinks and conversation at the Capitol Rotunda. Open to all registered attendees.",
+      "startTime": "2026-09-14T18:00:00Z",
+      "endTime": "2026-09-14T20:00:00Z",
+      "track": "Networking",
+      "speakerName": null,
+      "speakerTitle": null,
+      "capacity": 300
+    },
+    {
+      "id": "si-005",
+      "venueId": "ven-002",
+      "venueName": "Kiln SLC",
+      "title": "Design Systems at Scale",
+      "description": "How three Utah companies built and maintained design systems that scaled to 50+ engineers.",
+      "startTime": "2026-09-15T10:00:00Z",
+      "endTime": "2026-09-15T11:00:00Z",
+      "track": "Design",
+      "speakerName": "Camille Reyes",
+      "speakerTitle": "Head of Design, Crestline",
+      "capacity": 60
+    },
+    {
+      "id": "si-006",
+      "venueId": "ven-001",
+      "venueName": "The Beehive",
+      "title": "The State of Utah's Startup Ecosystem",
+      "description": "A data-driven look at startup formation, VC activity, and talent pipelines in the Mountain West region.",
+      "startTime": "2026-09-15T14:00:00Z",
+      "endTime": "2026-09-15T15:00:00Z",
+      "track": "Founders",
+      "speakerName": "Taylor Soren",
+      "speakerTitle": "Director, Silicon Slopes",
+      "capacity": 150
+    },
+    {
+      "id": "si-007",
+      "venueId": "ven-002",
+      "venueName": "Kiln SLC",
+      "title": "Building Reliable APIs at Scale",
+      "description": null,
+      "startTime": "2026-09-16T09:30:00Z",
+      "endTime": "2026-09-16T10:30:00Z",
+      "track": "Engineering",
+      "speakerName": "Devon Park",
+      "speakerTitle": "Principal Engineer, Stratum",
+      "capacity": 75
+    },
+    {
+      "id": "si-008",
+      "venueId": "ven-003",
+      "venueName": "Utah State Capitol Rotunda",
+      "title": "Closing Celebration",
+      "description": "Wrap up Utah Tech Week with a final celebration — live music, food, and the people who made the week great.",
+      "startTime": "2026-09-18T17:00:00Z",
+      "endTime": "2026-09-18T20:00:00Z",
+      "track": "Networking",
+      "speakerName": null,
+      "speakerTitle": null,
+      "capacity": 400
+    }
+  ],
+  "registrationModal": {
+    "states": {
+      "idle": {
+        "title": "Register for Utah Tech Week 2026",
+        "submitLabel": "Register — Free",
+        "submitLabelPaid": "Register — $25"
+      },
+      "loading": {
+        "submitLabel": "Registering…"
+      },
+      "success": {
+        "title": "You're registered!",
+        "message": "Check your email for a confirmation and your personal link to build your agenda.",
+        "ctaLabel": "Got it"
+      },
+      "alreadyRegistered": {
+        "title": "Already registered",
+        "message": "This email is already registered for this event. Check your inbox for your personal link.",
+        "ctaLabel": "Close"
+      }
+    }
+  }
+}
