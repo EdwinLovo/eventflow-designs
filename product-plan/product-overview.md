@@ -25,6 +25,8 @@ EventFlow is a multi-tenant event management platform where organizers create ev
 - Filterable schedule view by day, venue, and track
 - Interactive venue map (Mapbox GL JS)
 - Organizer dashboard with registration counts, per-session interest, and CSV export
+- Public organization landing pages for browsing events
+- Marketing landing page for organizer acquisition
 
 ## Planned Sections
 
@@ -33,6 +35,8 @@ EventFlow is a multi-tenant event management platform where organizers create ev
 3. **Public Event Page** — Shareable public-facing event page with event details, venue list, full schedule, and the registration flow
 4. **Attendee Dashboard** — Registered attendee's personal hub showing their events, the full browsable schedule, and their personal agenda
 5. **Venue Map** — Reusable interactive map component showing all venue locations as clickable pins with name, address, and directions
+6. **Organization Landing Page** — Public-facing page per organization where attendees browse events and navigate to register or purchase tickets
+7. **EventFlow Landing Page** — Marketing landing page for EventFlow with hero, feature highlights, testimonials, pricing teaser, FAQ, and sign-up CTAs
 
 ## Product Entities
 
@@ -67,5 +71,7 @@ Build EventFlow in milestones:
 4. **Public Event Page** — Public-facing event page with registration modal
 5. **Attendee Dashboard** — Personal attendee dashboard with agenda building
 6. **Venue Map** — Reusable VenueMap component (used inside event page, dashboard, and event management)
+7. **Organization Landing Page** — Public org page with event listings
+8. **EventFlow Landing Page** — Marketing page for the product
 
 Each milestone has a dedicated instruction document in `product-plan/instructions/incremental/`.

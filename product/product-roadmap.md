@@ -16,3 +16,9 @@ Registered attendee's personal hub showing their events, the full browsable sche
 
 ### 5. Venue Map
 Interactive map view embedded on the event page and attendee dashboard, showing all venue locations as clickable pins with name and address details.
+
+### 6. Organization Landing Page
+Public-facing page per organization (e.g., /org/<slug>) where attendees can browse that organization's events and navigate to register, log in, or purchase tickets — with organizer controls to show or hide specific events.
+
+### 7. EventFlow Landing Page
+Marketing landing page for EventFlow as a product, featuring a hero section with tagline, feature highlights, and calls-to-action for organizer sign-up and login.

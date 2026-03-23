@@ -653,3 +653,213 @@ After building VenueMap, replace the static map placeholders in:
 - [ ] Empty venues array renders nothing
 - [ ] SVG has `aria-label="Venue map"`, close button has `aria-label="Close"`
 - [ ] Light and dark mode both look correct
+
+---
+
+# Milestone 7: Organization Landing Page
+
+> **Prerequisites:** Milestone 4 (Public Event Page) — visitors navigate from org page to event pages
+
+## Goal
+
+Implement a public landing page for each organization (e.g., /org/<slug>) where visitors can browse the organization's events and navigate to register or purchase tickets.
+
+## Overview
+
+The Organization Landing Page is a standalone, public-facing page that showcases an organization's brand and events. Visitors see a hero section with the organization's cover image, logo, name, description, and social links, followed by a chronological grid of event cards. Events are separated into upcoming and past, with past events visually dimmed.
+
+**Key Functionality:**
+- Display organization hero with branding (cover image, logo, name, description, social links)
+- Show a responsive grid of rich event cards (cover image, name, dates, venue, ticket type/price)
+- Separate upcoming events from past events, with past events dimmed
+- Navigate to the Public Event Page when an event card is clicked
+- Show an empty state when no events are published
+
+## Components Provided
+
+Copy the section components from `product-plan/sections/organization-landing-page/components/`:
+
+- `OrganizationLandingPage` — Main page component with branded header, hero, event grid, and footer
+- `OrgHero` — Hero section with cover image (or gradient fallback), org logo (or initial letter fallback), name, description, and social links
+- `EventCard` — Rich event card with cover image, free/paid badge, date range, venue name, description, and hover interactions
+
+## Props Reference
+
+**Data props:**
+
+- `organization: PublicOrganization` — Organization with id, name, slug, description, logoUrl, coverImageUrl, socialLinks
+- `events: OrganizationEvent[]` — Array of events with id, name, slug, description, coverImageUrl, startDate, endDate, venueName, ticketType, ticketPriceCents, isUpcoming
+
+**Callback props:**
+
+| Callback | Triggered When |
+|----------|---------------|
+| `onEventClick` | Visitor clicks an event card (receives event ID) |
+
+## Expected User Flows
+
+### Flow 1: Browse Organization Events
+
+1. Visitor navigates to /org/<slug>
+2. Visitor sees the organization hero with logo, name, description, and social links
+3. Visitor scrolls to see upcoming events in a card grid
+4. Visitor scrolls further to see past events (dimmed styling)
+5. **Outcome:** Visitor can browse all public events for this organization
+
+### Flow 2: Navigate to Event Page
+
+1. Visitor sees an event card with name, dates, venue, and price
+2. Visitor clicks the event card
+3. **Outcome:** `onEventClick` fires with the event ID — route to /events/<slug>
+
+### Flow 3: View Organization With No Events
+
+1. Visitor navigates to /org/<slug> for an organization with no published events
+2. Visitor sees the hero, but below it an empty state: calendar icon + "No events yet" message
+3. **Outcome:** Visitor understands there are no events and can check back later
+
+## Empty States
+
+- **No events:** Calendar icon + "No events yet" heading + "[org name] hasn't published any events. Check back soon."
+- **No logo:** Amber circle with the organization's first initial letter
+- **No cover image:** Dark gradient fallback with subtle cross pattern
+
+## Testing
+
+See `product-plan/sections/organization-landing-page/tests.md` for UI behavior test specs.
+
+## Files to Reference
+
+- `product-plan/sections/organization-landing-page/README.md` — Feature overview and design intent
+- `product-plan/sections/organization-landing-page/tests.md` — UI behavior test specs
+- `product-plan/sections/organization-landing-page/components/` — React components
+- `product-plan/sections/organization-landing-page/types.ts` — TypeScript interfaces
+- `product-plan/sections/organization-landing-page/sample-data.json` — Test data
+
+## Done When
+
+- [ ] Page renders at /org/<slug> with organization data
+- [ ] Hero shows cover image (or gradient fallback), logo (or initial fallback), name, description, social links
+- [ ] Upcoming events render in a responsive card grid
+- [ ] Past events render below with dimmed styling
+- [ ] Clicking an event card navigates to the Public Event Page
+- [ ] Free events show "Free" badge, paid events show formatted price
+- [ ] Empty state displays when organization has no events
+- [ ] Responsive on mobile (single column) and desktop (3-column grid)
+- [ ] Light and dark mode both look correct
+
+---
+
+# Milestone 8: EventFlow Landing Page
+
+> **Prerequisites:** Milestone 2 (Organizer Login) — "Login" and "Get Started" CTAs link to login/onboarding
+
+## Goal
+
+Implement a public-facing marketing landing page for EventFlow that sells the platform to potential organizers and provides a clear path to sign up or log in.
+
+## Overview
+
+The EventFlow Landing Page is a full marketing page with multiple sections: sticky navigation, hero, problem-driven feature highlights, how-it-works steps, testimonials, pricing teaser, FAQ accordion, and a closing CTA. The page is standalone (no app shell) and designed to convert visitors into organizer sign-ups.
+
+**Key Functionality:**
+- Sticky nav bar with anchor links to page sections, plus Login and Get Started buttons
+- Dark hero section with headline, subtitle, and primary/secondary CTAs
+- 6 problem-driven feature cards covering the full EventFlow suite
+- 4-step "How It Works" vertical timeline
+- 3 testimonial cards with quotes and author info
+- Pricing teaser with sign-up CTA (no plan tiers)
+- FAQ accordion with 5 expandable items
+- Footer CTA banner matching the hero aesthetic
+
+## Components Provided
+
+Copy the section components from `product-plan/sections/eventflow-landing-page/components/`:
+
+- `EventFlowLandingPage` — Main page orchestrator with all sections
+- `LandingNav` — Fixed navigation bar with logo, anchor links, login/CTA buttons, and responsive mobile hamburger menu
+- `FeatureCard` — Problem-to-solution feature card with icon, problem label, solution title, and description
+- `TestimonialCard` — Quote card with quotation marks, author avatar (with initials fallback), name, and title
+- `FaqAccordion` — Expandable accordion with single-open behavior and chevron rotation animation
+
+## Props Reference
+
+**Data props:**
+
+- `hero: Hero` — Headline, subtitle, primaryCta text, optional secondaryCta text
+- `navLinks: NavLink[]` — Array of anchor links (label + anchor)
+- `features: Feature[]` — Array of features (problem, solution, description, icon)
+- `steps: Step[]` — Array of numbered steps (number, title, description)
+- `testimonials: Testimonial[]` — Array of quotes (quote, name, title, avatarUrl)
+- `pricing: Pricing` — Headline, description, ctaLabel, optional footnote
+- `faqItems: FaqItem[]` — Array of FAQ items (question, answer)
+- `footerCta: FooterCta` — Headline, subtitle, ctaLabel
+
+**Callback props:**
+
+| Callback | Triggered When |
+|----------|---------------|
+| `onLogin` | Visitor clicks "Log in" in the nav bar |
+| `onGetStarted` | Visitor clicks any "Get Started" or "Sign Up" CTA |
+| `onSecondaryCta` | Visitor clicks the secondary CTA in the hero |
+
+## Expected User Flows
+
+### Flow 1: Browse the Landing Page
+
+1. Visitor arrives at the landing page
+2. Visitor reads the hero headline and subtitle
+3. Visitor scrolls through features, how-it-works, testimonials, pricing, FAQ
+4. **Outcome:** Visitor understands EventFlow's value proposition
+
+### Flow 2: Sign Up via CTA
+
+1. Visitor reads the hero and clicks "Get Started — It's Free"
+2. **Outcome:** `onGetStarted` fires — route to organizer onboarding
+
+### Flow 3: Navigate via Sticky Nav
+
+1. Visitor clicks "Pricing" in the sticky nav bar
+2. Page scrolls to the pricing section
+3. Visitor clicks "Sign Up Free"
+4. **Outcome:** `onGetStarted` fires — route to organizer onboarding
+
+### Flow 4: Browse FAQ
+
+1. Visitor scrolls to the FAQ section
+2. Visitor clicks a question to expand the answer
+3. Visitor clicks another question — the previous one collapses
+4. **Outcome:** Visitor finds answers to common questions
+
+## Empty States
+
+No primary empty states — the landing page content is static/CMS-driven. If the features or FAQ arrays were empty, the sections would simply not render visible content.
+
+## Testing
+
+See `product-plan/sections/eventflow-landing-page/tests.md` for UI behavior test specs.
+
+## Files to Reference
+
+- `product-plan/sections/eventflow-landing-page/README.md` — Feature overview and design intent
+- `product-plan/sections/eventflow-landing-page/tests.md` — UI behavior test specs
+- `product-plan/sections/eventflow-landing-page/components/` — React components
+- `product-plan/sections/eventflow-landing-page/types.ts` — TypeScript interfaces
+- `product-plan/sections/eventflow-landing-page/sample-data.json` — Test data
+
+## Done When
+
+- [ ] Landing page renders with all 8 sections (nav, hero, features, how-it-works, testimonials, pricing, FAQ, footer CTA)
+- [ ] Sticky nav stays fixed on scroll with backdrop blur
+- [ ] Nav anchor links scroll to correct page sections
+- [ ] Mobile hamburger menu opens/closes and shows nav links + buttons
+- [ ] Hero renders with dark background, amber glow, headline, subtitle, and CTAs
+- [ ] 6 feature cards render in a responsive grid with problem labels and solution titles
+- [ ] 4 how-it-works steps render with numbered circles and connector lines
+- [ ] 3 testimonial cards render with quotes and author info
+- [ ] Pricing teaser renders with headline and CTA
+- [ ] FAQ accordion items expand/collapse with only one open at a time
+- [ ] All "Get Started" CTAs call `onGetStarted`
+- [ ] "Log in" button calls `onLogin`
+- [ ] Responsive on mobile
+- [ ] Light and dark mode both look correct

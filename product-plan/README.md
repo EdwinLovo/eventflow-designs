@@ -11,13 +11,13 @@ This folder contains everything needed to implement EventFlow.
 **Instructions:**
 - `product-overview.md` — Product summary (provide with every implementation)
 - `instructions/one-shot-instructions.md` — All milestones combined for full implementation
-- `instructions/incremental/` — Milestone-by-milestone instructions (shell, then sections)
+- `instructions/incremental/` — 8 milestone instructions (shell + 7 sections)
 
 **Design Assets:**
 - `design-system/` — Colors, fonts, design tokens
 - `data-shapes/` — UI data contracts (the shapes of data components expect)
 - `shell/` — Application shell components
-- `sections/` — All section components, types, sample data, and test specs
+- `sections/` — 7 section component packages with test specs
 
 ## How to Use This
 

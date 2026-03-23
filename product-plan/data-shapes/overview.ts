@@ -194,3 +194,97 @@ export interface VenueMapVenue {
   latitude: number
   longitude: number
 }
+
+// -----------------------------------------------------------------------------
+// From: sections/organization-landing-page
+// -----------------------------------------------------------------------------
+
+export type OrgLandingTicketType = 'free' | 'paid'
+
+export type SocialPlatform = 'twitter' | 'linkedin' | 'instagram' | 'website'
+
+export interface SocialLink {
+  platform: SocialPlatform
+  url: string
+}
+
+export interface PublicOrganization {
+  id: string
+  name: string
+  slug: string
+  description: string
+  logoUrl?: string | null
+  coverImageUrl?: string | null
+  socialLinks: SocialLink[]
+}
+
+export interface OrganizationEvent {
+  id: string
+  name: string
+  slug: string
+  description: string
+  coverImageUrl?: string | null
+  startDate: string
+  endDate: string
+  venueName: string
+  ticketType: OrgLandingTicketType
+  ticketPriceCents?: number | null
+  isUpcoming: boolean
+}
+
+// -----------------------------------------------------------------------------
+// From: sections/eventflow-landing-page
+// -----------------------------------------------------------------------------
+
+export interface Hero {
+  headline: string
+  subtitle: string
+  primaryCta: string
+  secondaryCta?: string
+}
+
+export interface NavLink {
+  label: string
+  anchor: string
+}
+
+export interface Feature {
+  id: string
+  problem: string
+  solution: string
+  description: string
+  icon: string
+}
+
+export interface Step {
+  number: number
+  title: string
+  description: string
+}
+
+export interface Testimonial {
+  id: string
+  quote: string
+  name: string
+  title: string
+  avatarUrl?: string | null
+}
+
+export interface Pricing {
+  headline: string
+  description: string
+  ctaLabel: string
+  footnote?: string
+}
+
+export interface FaqItem {
+  id: string
+  question: string
+  answer: string
+}
+
+export interface FooterCta {
+  headline: string
+  subtitle: string
+  ctaLabel: string
+}

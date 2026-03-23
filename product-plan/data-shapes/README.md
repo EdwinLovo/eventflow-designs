@@ -18,6 +18,14 @@ How you model, store, and fetch this data on the backend is an implementation de
 - **AttendeeEvent** — Event info scoped to the attendee's dashboard — used in: attendee-dashboard
 - **AttendeeScheduleItem** — Schedule item with capacity status for attendee view — used in: attendee-dashboard
 - **VenueMapVenue** — Venue with coordinates for map rendering — used in: venue-map
+- **PublicOrganization** — Organization with branding, description, and social links — used in: organization-landing-page
+- **OrganizationEvent** — Event card data for organization landing page — used in: organization-landing-page
+- **Hero** — Landing page hero section content — used in: eventflow-landing-page
+- **Feature** — Product feature highlight (problem/solution) — used in: eventflow-landing-page
+- **Step** — How-it-works step — used in: eventflow-landing-page
+- **Testimonial** — Social proof quote from an organizer — used in: eventflow-landing-page
+- **Pricing** — Pricing teaser content — used in: eventflow-landing-page
+- **FaqItem** — FAQ question and answer — used in: eventflow-landing-page
 
 ## Per-Section Types
 
@@ -28,6 +36,8 @@ Each section includes its own `types.ts` with the full interface definitions:
 - `sections/public-event-page/types.ts`
 - `sections/attendee-dashboard/types.ts`
 - `sections/venue-map/types.ts`
+- `sections/organization-landing-page/types.ts`
+- `sections/eventflow-landing-page/types.ts`
 
 ## Combined Reference
 

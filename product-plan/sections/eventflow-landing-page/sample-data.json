@@ -1,0 +1,155 @@
+{
+  "_meta": {
+    "models": {
+      "hero": "The hero section content including headline, subtitle, and CTA text.",
+      "navLink": "An anchor link in the sticky navigation bar that scrolls to a page section.",
+      "feature": "A product feature highlight framed as a problem and its solution.",
+      "step": "A numbered step in the 'How It Works' section describing the organizer journey.",
+      "testimonial": "A social proof quote from an organizer who uses EventFlow.",
+      "pricing": "The pricing teaser section content with headline and CTA.",
+      "faqItem": "A frequently asked question with an expandable answer.",
+      "footerCta": "The closing call-to-action banner content."
+    },
+    "relationships": [
+      "All models are standalone content blocks — no relational dependencies"
+    ]
+  },
+  "hero": {
+    "headline": "Events that run themselves",
+    "subtitle": "EventFlow gives organizers everything they need to create, manage, and sell out multi-venue events — while attendees get a seamless experience from registration to personal agenda.",
+    "primaryCta": "Get Started — It's Free",
+    "secondaryCta": "See How It Works"
+  },
+  "navLinks": [
+    { "label": "Features", "anchor": "#features" },
+    { "label": "Pricing", "anchor": "#pricing" },
+    { "label": "FAQ", "anchor": "#faq" }
+  ],
+  "features": [
+    {
+      "id": "feat_01",
+      "problem": "Unreadable event schedules",
+      "solution": "Filterable schedule view",
+      "description": "Stop sending spreadsheets. EventFlow gives attendees a filterable schedule grouped by day, venue, and track — so they find the right sessions in seconds, not minutes.",
+      "icon": "calendar"
+    },
+    {
+      "id": "feat_02",
+      "problem": "Scattered venue information",
+      "solution": "Interactive venue map",
+      "description": "No more Googling addresses. Every venue appears as a pin on an interactive map with name, address, and directions — embedded right in the event page.",
+      "icon": "map-pin"
+    },
+    {
+      "id": "feat_03",
+      "problem": "Fragmented registration",
+      "solution": "Unified registration flow",
+      "description": "One flow for free and paid events. Attendees enter their info, complete Stripe Checkout if needed, and get a magic link to their dashboard. No accounts, no passwords.",
+      "icon": "ticket"
+    },
+    {
+      "id": "feat_04",
+      "problem": "No visibility into demand",
+      "solution": "Organizer analytics dashboard",
+      "description": "See total registrations, per-session interest, and download attendee lists as CSV. Know which sessions are heating up before the event even starts.",
+      "icon": "bar-chart"
+    },
+    {
+      "id": "feat_05",
+      "problem": "Attendees forget what they signed up for",
+      "solution": "Personal agenda builder",
+      "description": "Attendees add sessions to a personal agenda and see a clean, filtered view of their own day. Capacity warnings help them grab popular sessions before they fill up.",
+      "icon": "bookmark"
+    },
+    {
+      "id": "feat_06",
+      "problem": "Managing multi-venue events is chaos",
+      "solution": "Multi-event & venue management",
+      "description": "Create organizations, spin up events, add venues with coordinates, and build schedules with tracks, speakers, and capacity limits — all from one dashboard.",
+      "icon": "layers"
+    }
+  ],
+  "steps": [
+    {
+      "number": 1,
+      "title": "Create your organization",
+      "description": "Sign in with Google, name your organization, and you're ready to go. No setup fees, no credit card required."
+    },
+    {
+      "number": 2,
+      "title": "Build your event",
+      "description": "Add venues, create your schedule with sessions and tracks, set ticket pricing, and customize your public event page."
+    },
+    {
+      "number": 3,
+      "title": "Share and sell",
+      "description": "Publish your event page, share the link, and watch registrations roll in. Stripe handles payments — you get paid directly."
+    },
+    {
+      "number": 4,
+      "title": "Run your event",
+      "description": "Monitor attendance in real time, track session popularity, and export attendee data whenever you need it."
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test_01",
+      "quote": "We ran Utah Tech Week on EventFlow last year — 3,000 attendees across 12 venues and not a single scheduling disaster. The agenda builder alone saved us hundreds of support emails.",
+      "name": "Sarah Chen",
+      "title": "Director of Operations, Utah Tech Week",
+      "avatarUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=face"
+    },
+    {
+      "id": "test_02",
+      "quote": "I switched from three different tools to EventFlow for our monthly meetups. Registration, venue info, and the schedule are all in one place now. My attendees actually know where to go.",
+      "name": "Marcus Rivera",
+      "title": "Founder, Denver Startup Community",
+      "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face"
+    },
+    {
+      "id": "test_03",
+      "quote": "The per-session interest data is gold. We used it to right-size our rooms and even added a second session for our most popular workshop. EventFlow pays for itself.",
+      "name": "Priya Patel",
+      "title": "Conference Manager, TechCrunch Disrupt Regional",
+      "avatarUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face"
+    }
+  ],
+  "pricing": {
+    "headline": "Simple, transparent pricing",
+    "description": "Start for free with unlimited events. Upgrade when you need advanced analytics, custom branding, and priority support.",
+    "ctaLabel": "Sign Up Free",
+    "footnote": "No credit card required"
+  },
+  "faqItems": [
+    {
+      "id": "faq_01",
+      "question": "Is EventFlow free to use?",
+      "answer": "Yes — you can create an organization, build events, and manage registrations at no cost. Paid plans unlock advanced features like custom branding, priority support, and detailed analytics."
+    },
+    {
+      "id": "faq_02",
+      "question": "How does ticketing and payments work?",
+      "answer": "EventFlow integrates with Stripe for paid events. Attendees complete checkout in a secure Stripe-hosted flow, and funds are deposited directly to your connected Stripe account. Free events skip the payment step entirely."
+    },
+    {
+      "id": "faq_03",
+      "question": "Can I run events with multiple venues?",
+      "answer": "Absolutely. Add as many venues as you need, each with an address and map coordinates. Attendees see all venues on an interactive map and can filter the schedule by venue."
+    },
+    {
+      "id": "faq_04",
+      "question": "Do attendees need to create an account?",
+      "answer": "No. Attendees register with just their name and email. They access their personal dashboard via a magic link sent to their inbox — no passwords to remember."
+    },
+    {
+      "id": "faq_05",
+      "question": "Can I export my attendee data?",
+      "answer": "Yes. The organizer dashboard lets you download a full attendee list as a CSV file at any time, including registration dates and per-session agenda data."
+    }
+  ],
+  "footerCta": {
+    "headline": "Ready to run your next event?",
+    "subtitle": "Join thousands of organizers who trust EventFlow to power their events.",
+    "ctaLabel": "Get Started — It's Free"
+  }
+}

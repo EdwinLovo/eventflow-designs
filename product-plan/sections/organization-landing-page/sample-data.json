@@ -1,0 +1,118 @@
+{
+  "_meta": {
+    "models": {
+      "organization": "The organization whose public landing page is being viewed. Includes branding, description, and social links.",
+      "event": "An event hosted by the organization, shown as a rich card on the landing page. Includes cover image, dates, venue, ticket info, and visibility status."
+    },
+    "relationships": [
+      "Organization has many Events",
+      "Each Event belongs to an Organization and may reference a primary venue name for display"
+    ]
+  },
+  "organization": {
+    "id": "org_01",
+    "name": "Utah Tech Week",
+    "slug": "utah-tech-week",
+    "description": "Utah's premier week-long celebration of technology, innovation, and entrepreneurship. Join thousands of founders, engineers, designers, and investors for keynotes, workshops, pitch competitions, and community events across the Wasatch Front.",
+    "logoUrl": "https://images.unsplash.com/photo-placeholder-logo.png",
+    "coverImageUrl": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200&h=400&fit=crop",
+    "socialLinks": [
+      { "platform": "twitter", "url": "https://twitter.com/utahtechweek" },
+      { "platform": "linkedin", "url": "https://linkedin.com/company/utah-tech-week" },
+      { "platform": "website", "url": "https://utahtechweek.com" }
+    ]
+  },
+  "events": [
+    {
+      "id": "evt_01",
+      "name": "UTW 2026: Main Conference",
+      "slug": "utw-2026-main-conference",
+      "description": "The flagship two-day conference featuring keynotes from industry leaders, breakout sessions on AI, fintech, and SaaS, plus networking receptions at The Grand America.",
+      "coverImageUrl": "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=600&h=300&fit=crop",
+      "startDate": "2026-06-15",
+      "endDate": "2026-06-16",
+      "venueName": "The Grand America Hotel",
+      "ticketType": "paid",
+      "ticketPriceCents": 29900,
+      "isUpcoming": true
+    },
+    {
+      "id": "evt_02",
+      "name": "Startup Pitch Night",
+      "slug": "startup-pitch-night",
+      "description": "Ten early-stage startups pitch to a panel of Utah VCs for a chance at $50K in seed funding. Open to spectators — come cheer on the next big thing.",
+      "coverImageUrl": "https://images.unsplash.com/photo-1559136555-9303baea8ebd?w=600&h=300&fit=crop",
+      "startDate": "2026-06-17",
+      "endDate": "2026-06-17",
+      "venueName": "Kiln Lehi",
+      "ticketType": "free",
+      "ticketPriceCents": null,
+      "isUpcoming": true
+    },
+    {
+      "id": "evt_03",
+      "name": "Women in Tech Breakfast",
+      "slug": "women-in-tech-breakfast",
+      "description": "An intimate morning gathering celebrating women leaders in Utah's tech ecosystem. Featuring a fireside chat with three CTOs and a catered breakfast from Ritual Chocolate.",
+      "coverImageUrl": "https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=600&h=300&fit=crop",
+      "startDate": "2026-06-18",
+      "endDate": "2026-06-18",
+      "venueName": "Clubhouse SLC",
+      "ticketType": "paid",
+      "ticketPriceCents": 4500,
+      "isUpcoming": true
+    },
+    {
+      "id": "evt_04",
+      "name": "AI/ML Workshop: From Prototype to Production",
+      "slug": "ai-ml-workshop",
+      "description": "A hands-on full-day workshop covering model training, deployment pipelines, and monitoring. Bring your laptop — you'll leave with a working ML service running on your own infrastructure.",
+      "coverImageUrl": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&h=300&fit=crop",
+      "startDate": "2026-06-19",
+      "endDate": "2026-06-19",
+      "venueName": "Silicon Slopes HQ",
+      "ticketType": "paid",
+      "ticketPriceCents": 14900,
+      "isUpcoming": true
+    },
+    {
+      "id": "evt_05",
+      "name": "Community Closing Party",
+      "slug": "community-closing-party",
+      "description": "Cap off Utah Tech Week with live music, local food trucks, and an open bar on the rooftop. All badge-holders welcome.",
+      "coverImageUrl": null,
+      "startDate": "2026-06-20",
+      "endDate": "2026-06-20",
+      "venueName": "The Monarch",
+      "ticketType": "free",
+      "ticketPriceCents": null,
+      "isUpcoming": true
+    },
+    {
+      "id": "evt_06",
+      "name": "UTW 2025: Main Conference",
+      "slug": "utw-2025-main-conference",
+      "description": "Last year's flagship event brought together over 3,000 attendees for two days of talks, workshops, and community building across downtown Salt Lake City.",
+      "coverImageUrl": "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=600&h=300&fit=crop",
+      "startDate": "2025-06-10",
+      "endDate": "2025-06-11",
+      "venueName": "Salt Palace Convention Center",
+      "ticketType": "paid",
+      "ticketPriceCents": 24900,
+      "isUpcoming": false
+    },
+    {
+      "id": "evt_07",
+      "name": "UTW 2025: Hackathon",
+      "slug": "utw-2025-hackathon",
+      "description": "A 48-hour hackathon where 200 developers built projects around the theme of civic tech. Winners received prizes from Pluralsight and Qualtrics.",
+      "coverImageUrl": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&h=300&fit=crop",
+      "startDate": "2025-06-12",
+      "endDate": "2025-06-13",
+      "venueName": "BoomStartup",
+      "ticketType": "free",
+      "ticketPriceCents": null,
+      "isUpcoming": false
+    }
+  ]
+}
